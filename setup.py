@@ -76,12 +76,12 @@ local_requirements = [
 
 # Standard requirements
 requirements = [
-    'gevent>=0.13,<2',
+    'gevent>=0.13,<24',
     'monotonic',
     'pymodbus>=1.2,<2',
     'setuptools',
     'simplejson>=3.3,<4',
-    'wheel==0.30',
+    'wheel==0.38.1',
 ]
 
 install_requires = (
